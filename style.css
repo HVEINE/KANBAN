@@ -1,0 +1,144 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
+    margin: 0;
+}
+
+header{
+    background-color: #405b8e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main{
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.formulario, .quadro, .grafico{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2{
+    color: #405b8e;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input, textarea, select{
+    padding: 9px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+textarea{
+    min-height: 60px;
+}
+
+button{
+    background-color: #405b8e;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #2d426b;
+}
+
+.esconder{
+    display: none;
+}
+
+.colunas{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.coluna{
+    background-color: #eeeeee;
+    padding: 12px;
+    border-radius: 6px;
+    min-height: 150px;
+}
+
+.coluna h3{
+    text-align: center;
+}
+
+.cartao{
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    border-left: 5px solid gray;
+    overflow-wrap: anywhere;
+}
+
+.cartao h4{
+    margin-top: 0;
+}
+
+.cartao p{
+    font-size: 14px;
+}
+
+.prioridade-baixa{
+    border-left-color: green;
+}
+
+.prioridade-media{
+    border-left-color: orange;
+}
+
+.prioridade-alta{
+    border-left-color: red;
+}
+
+.botoesCartao{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.botoesCartao button{
+    font-size: 12px;
+    padding: 6px;
+}
+
+.areaGrafico{
+    width: 100%;
+    max-width: 350px;
+    height: 280px;
+    margin: auto;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 700px){
+    .colunas{
+        grid-template-columns: 1fr;
+    }
+
+    main{
+        width: 94%;
+    }
+}

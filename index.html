@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Quadro Kanban</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Meu Quadro de Tarefas</h1>
+        <p>Organize suas tarefas aqui!</p>
+    </header>
+    <main>
+        <section class="formulario">
+            <h2 id="tituloFormulario">Cadastrar tarefa</h2>
+            <form id="formTarefa">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" required>
+                <label for="descricao">Descrição:</label>
+                <textarea id="descricao" required></textarea>
+                <label for="prioridade">Prioridade:</label>
+                <select id="prioridade" required>
+                    <option value="">Selecione</option>
+                    <option value="baixa">Baixa</option>
+                    <option value="media">Média</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <label for="prazo">Prazo:</label>
+                <input type="date" id="prazo" required>
+                <button type="submit" id="botaoSalvar">Cadastrar tarefa</button>
+                <button type="button" id="botaoCancelar" class="esconder">Cancelar edição</button>
+            </form>
+        </section>
+        <section class="quadro">
+            <h2>Quadro Kanban</h2>
+            <div class="colunas">
+                <div class="coluna">
+                    <h3>A fazer: <span id="quantidadeTodo">0</span></h3>
+                    <div id="listaTodo"></div>
+                </div>
+                <div class="coluna">
+                    <h3>Em andamento: <span id="quantidadeDoing">0</span></h3>
+                    <div id="listaDoing"></div>
+                </div>
+                <div class="coluna">
+                    <h3>Concluídas: <span id="quantidadeDone">0</span></h3>
+                    <div id="listaDone"></div>
+                </div>
+            </div>
+        </section>
+        <section class="grafico">
+            <h2>Gráfico das tarefas</h2>
+            <div class="areaGrafico">
+                <canvas id="graficoTarefas"></canvas>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
